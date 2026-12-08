@@ -1,8 +1,8 @@
-ansible~=9.1.0
-ansible-lint~=6.22.1
-docker~=6.1.3
-molecule~=6.0.3
-molecule-plugins[docker]~=23.5.0
-tox~=4.11.4
-testinfra~=6.0.0
-yamllint~=1.33.0
+ansible~=15.1.0
+ansible-lint~=26.11.1
+docker~=7.2.0
+molecule~=26.12.0
+molecule-plugins[docker]~=26.11.0
+tox~=4.67.21
+pytest-testinfra~=10.2.2
+yamllint~=1.38.0
