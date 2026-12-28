@@ -4,5 +4,5 @@ docker~=7.2.0
 molecule~=26.12.0
 molecule-plugins[docker]~=26.11.0
 tox~=4.67.21
-pytest-testinfra~=10.2.2
+pytest-testinfra~=11.0.0
 yamllint~=1.38.0
